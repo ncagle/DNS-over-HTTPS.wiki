@@ -1,5 +1,3 @@
-# DoH - DNS over HTTPS
-
 DoH queries resolve over HTTPS for privacy, performance, and security. DoH also makes it easier to use a name server of your choice instead of the one configured for your system.
 
 _Cloned on 2025-09-05_<br>
